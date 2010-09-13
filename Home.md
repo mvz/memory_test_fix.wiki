@@ -1,1 +1,0 @@
-Welcome to the memory_test_fix wiki!
